@@ -712,7 +712,7 @@ p{color:var(--c-text-dim); margin-bottom:12px;}
     </div>
     <div class="eyebrow">Now Waddling</div>
     <h1>HOODDUCKS</h1>
-    <p class="tagline">Quack quack, mfers. 3,333 HoodDucks are waddling onto Robinhood. No promises. Just pond energy.</p>
+    <p class="tagline">Quack quack, mfers. 3,333 HoodDucks are waddling onto Robinhood.</p>
     <div class="hero-ctas">
       <a class="btn btn-primary" href="#" onclick="showPage('whitelist');return false;">Join Whitelist</a>
       <a class="btn btn-outline" href="#" onclick="showPage('sneakpeeks');return false;">Sneak Peeks</a>
@@ -841,7 +841,17 @@ p{color:var(--c-text-dim); margin-bottom:12px;}
 <main class="page" id="page-whitelist">
   <div class="eyebrow">Get In Early</div>
   <h2>Join The Whitelist</h2>
-  <p style="margin-bottom:20px;">Drop your wallet below. No promises, just a better shot at the pond.</p>
+
+  <div class="card" style="margin-top:20px;">
+    <h3 style="margin-bottom:6px;">Step 1 — Like &amp; Retweet</h3>
+    <p style="font-size:13px; margin-bottom:14px;">Head to our pinned post, like it, and retweet it. Then come back and fill out the form below.</p>
+    <a class="btn btn-primary" href="https://x.com/_Hoodducks" target="_blank" rel="noopener noreferrer" style="width:100%; justify-content:center;">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23.3 22h-6.9l-5.4-7-6.2 7H1.6l8.1-9.3L1 2h7.1l4.9 6.4L18.9 2zm-1.2 18h1.9L7.4 4H5.4l12.3 16z"/></svg>
+      Open @_Hoodducks on X
+    </a>
+  </div>
+
+  <div class="eyebrow" style="margin-top:28px;">Step 2</div>
 
   <form id="whitelist-form">
     <div class="form-group">
@@ -853,8 +863,8 @@ p{color:var(--c-text-dim); margin-bottom:12px;}
       <input type="text" id="twitter" name="twitter" placeholder="@yourhandle" required autocomplete="off">
     </div>
     <div class="form-group">
-      <label for="email">Email <span style="opacity:0.5;">(optional)</span></label>
-      <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="off">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="off">
     </div>
     <button type="submit" class="submit-btn" id="submit-btn">Waddle In</button>
     <div class="form-status" id="form-status"></div>
@@ -883,7 +893,7 @@ p{color:var(--c-text-dim); margin-bottom:12px;}
   </a>
   <a class="dock-item" data-page="team" href="#" onclick="showPage('team');return false;">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-    Team
+    Ducks
   </a>
   <a class="dock-item" data-page="faq" href="#" onclick="showPage('faq');return false;">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 015 0c0 1.5-2.5 2-2.5 3.5M12 17h.01"/></svg>
